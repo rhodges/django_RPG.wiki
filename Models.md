@@ -51,3 +51,8 @@ By building a robust database, it should be possible to emulate most of the need
   * item_class FK
   * equip_type (FK/choice)
 * SpecialEncounter ???
+* Inventory
+* InventoryItem
+  * inventory FK
+* SaveFile
+  * state JSON

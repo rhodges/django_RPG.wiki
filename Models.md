@@ -17,6 +17,7 @@ By building a robust database, it should be possible to emulate most of the need
 * ImageBlock
   * bottom_img File
   * top_img File
+  * top_image_z Int
   * top-opacity Float
 * Character
   * sprite File
